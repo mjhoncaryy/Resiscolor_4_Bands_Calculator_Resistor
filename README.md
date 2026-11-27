@@ -35,7 +35,7 @@ Langkah-langkah untuk menginstall program ini secara lokal
 1. Pilih folder yang akan menjadi repository program. 
 2. Clone repo
   ```sh
-  git clone https://github.com/mjhoncaryy/terakhir-asli.git
+  git clone Resiscolor_4_Bands_Calculator_Resistor.git
   ```
 <!-- USAGE EXAMPLES -->
 ## Usage
@@ -49,4 +49,4 @@ Proyek ini dikembangkan dibawah lisensi MIT. Lihat `LICENSE` untuk info lebih la
 <!-- CONTACT -->
 ## Contact
 * Team Resiscolor - timresiscolor@gmail.com
-* Project Link: [https://github.com/mjhoncaryy/terakhir-asli](https://github.com/mjhoncaryy/terakhir-asli)
+* Project Link: [https://github.com/mjhoncaryy/Resiscolor_4_Bands_Calculator_Resistor](https://github.com/mjhoncaryy/Resiscolor_4_Bands_Calculator_Resistor)
