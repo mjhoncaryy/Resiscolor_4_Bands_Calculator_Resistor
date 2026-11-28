@@ -31,7 +31,7 @@ Dalam pengembangan website kalkulator warna resistor ini, kami menggunakan beber
 <!-- GETTING STARTED -->
 ## Installation
 Langkah-langkah untuk menginstall program ini secara lokal
-
+ 
 1. Pilih folder yang akan menjadi repository program. 
 2. Clone repo
   ```sh
