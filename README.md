@@ -35,4 +35,3 @@ Kontak: timresiscolor@gmail.com
 ## Lisensi
 
 [MIT](LICENSE)
- 
