@@ -63,10 +63,12 @@ function toleranceToValue(color) {
   const toleranceValues = {
     brown: "±1%",
     red: "±2%",
+    orange: "±0.05%",
+    yellow: "±0.02%",
     green: "±0.5%",
     blue: "±0.25%",
     violet: "±0.1%",
-    gray: "±0.05%",
+    gray: "±0.01%",
     gold: "±5%",
     silver: "±10%",
   };

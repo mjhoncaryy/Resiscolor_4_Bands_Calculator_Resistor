@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="shorcut icon" type="x-icon" href="/resource/logo/logo.png">
+    <link rel="icon" type="image/png" href="/resource/logo/logo.png">
     <title>Resiscolor</title>
     <link rel="stylesheet" href="/web/css/style.css" />
     <!--FONTS-->
@@ -28,7 +28,7 @@
     <nav>
       <div class="logo">
         <a onclick="location.reload()"
-          ><img src="/resource/logo/logo.png" alt="my-avatar"
+          ><img src="/resource/logo/logo.png" alt="Logo Resiscolor"
         /></a>
         <a class="nav-title" onclick="location.reload()"><h2 style="color: white;">Resis<span>color</span></h2></a>
       </div>
@@ -100,6 +100,8 @@
                       <option value="violet">Ungu</option>
                       <option value="gray">Abu-abu</option>
                       <option value="white">Putih</option>
+                      <option value="gold">Emas (× 0.1)</option>
+                      <option value="silver">Perak (× 0.01)</option>
                   </select>
               </div>
   
@@ -109,10 +111,12 @@
                       <option value="#ebdbcb">Pilih Gelang Keempat (Toleransi)</option>
                       <option value="brown">Coklat (±1%)</option>
                       <option value="red">Merah (±2%)</option>
+                      <option value="orange">Oranye (±0.05%)</option>
+                      <option value="yellow">Kuning (±0.02%)</option>
                       <option value="green">Hijau (±0.5%)</option>
                       <option value="blue">Biru (±0.25%)</option>
                       <option value="violet">Ungu (±0.1%)</option>
-                      <option value="gray">Abu-abu (±0.05%)</option>
+                      <option value="gray">Abu-abu (±0.01%)</option>
                       <option value="gold">Emas (±5%)</option>
                       <option value="silver">Perak (±10%)</option>
                   </select>
@@ -130,16 +134,16 @@
     <!--PENGERTIAN-->
     <section class="main2">
       <div class="kalkulator">
-        <h1 class="autoShow">What Is Resistor?</h1>
+        <h1 class="autoShow">What Is a Resistor?</h1>
         <hr>
         <p class="text-pengertian autoShow"><span><b>Apa itu resistor?</b></span></p>
-        <p class="text-pengertian autoShow">Resistor adalah sebuah alat elektronik yang berfungsi dalam menentukan nilai hambatan (Ω) dengan cara menghambat aliran arus listrik pada rangkaiannya. Kode warna resistor diimplementsikan ke dalam pita/gelang warna yang terdapat pada tubuh resistor. Setiap warna yang tertera mewakili suatu nilai tertentu. Pada resistor gelang 4 warna, gelang pertama dan kedua menunjukan nilai resitansi. Sementara gelang ketiga dan keempat berturur-turut menunjukan nilai pengali dan nilai toleransi. Sedangkan kalkulator resistor warna adalah sebuah alat berupa perangkat lunak atau fisik yang dibuat untuk membantu penggunanya dalam menentukan nilai resistansi melalui kode warna yang tertera pada pita/gelang warna. Pita/gelang tersebut tertera pada tubuh kalkulator resistor.</p>
+        <p class="text-pengertian autoShow">Resistor adalah sebuah alat elektronik yang berfungsi dalam menentukan nilai hambatan (Ω) dengan cara menghambat aliran arus listrik pada rangkaiannya. Kode warna resistor diimplementasikan ke dalam pita/gelang warna yang terdapat pada tubuh resistor. Setiap warna yang tertera mewakili suatu nilai tertentu. Pada resistor gelang 4 warna, gelang pertama dan kedua menunjukkan nilai resistansi. Sementara gelang ketiga dan keempat berturut-turut menunjukkan nilai pengali dan nilai toleransi. Sedangkan kalkulator resistor warna adalah sebuah alat berupa perangkat lunak atau fisik yang dibuat untuk membantu penggunanya dalam menentukan nilai resistansi melalui kode warna yang tertera pada pita/gelang warna.</p>
         <br>
       <hr>
 
         <h1 class="autoShow"><span>How to Use</span> the Resistor Color Code Calculator?</h1> 
          <br>
-        <p class="text-pengertian autoShow">Apakah kamu mengalami kesulitan membaca kode warna resistor? Jika jawabannya adalah ya, alat ini dirancang khusus untukmu! Kalkulator Kode Warna Resistor kami adalah alat yang berguna untuk membaca resistor berkomposisi karbon tipe 4 gelang. Untuk menggunakan alat ini, cukup pilih warna tertentu perhatikan bagaimana pita pada ilustrasi resistor berubah. Nilai resistansi ditampilkan pada bagian bawah bersama dengan nilai toleransi.</p>
+        <p class="text-pengertian autoShow">Apakah kamu mengalami kesulitan membaca kode warna resistor? Jika jawabannya adalah ya, alat ini dirancang khusus untukmu! Kalkulator Kode Warna Resistor kami adalah alat yang berguna untuk membaca resistor berkomposisi karbon tipe 4 gelang. Untuk menggunakan alat ini, cukup pilih warna tertentu, lalu perhatikan bagaimana pita pada ilustrasi resistor berubah. Nilai resistansi ditampilkan pada bagian bawah bersama dengan nilai toleransi.</p>
         <br><h3>Kode untuk warna pada resistor:</h3>
         <table>
           <tr>
@@ -170,7 +174,7 @@
               <td><div class="color-box orange"></div> Orange</td>
               <td>3</td>
               <td>× 1K</td>
-              <td>±0.05% (W)</td>
+              <td>±0.05%</td>
           </tr>
           <tr>
               <td><div class="color-box yellow"></div> Yellow</td>
@@ -247,7 +251,7 @@
           <div class="manfaat">
             <div class="teks-manfaat">
               <h2>Manfaat</h2>
-              <p>Kalkulator warna resistor memiliki beberapa manfaat bagi bidang elektonika, website ini memberikan kemudahan bagi pengguna yang mendalami bidang elektronika untuk mengecek nilai resistor secara instan. Tidak perlu lagi membawa tabel referensi fisik atau melakukan perhitungan manual yang memakan waktu. Cukup dengan beberapa klik, pengguna dapat mengetahui nilai presisi resistor yang mereka butuhkan, kapan pun dan di mana pun melalui perangkat elektronik mereka. Website ini memberikan nilai keakuratan yang tinggi. Hal ini sangat krusial dalam merancang sirkuit elektronik yang membutuhkan presisi tinggi, di mana kesalahan kecil sekalipun dapat berdampak signifikan pada kinerja rangkaian. User interface yang sederhana memudahkan siapa pun untuk menggunakannya, sambil menghemat waktu dan tenaga dalam proses pengecekan dan perhitungan resistor.  </p>
+              <p>Kalkulator warna resistor memiliki beberapa manfaat bagi bidang elektronika, website ini memberikan kemudahan bagi pengguna yang mendalami bidang elektronika untuk mengecek nilai resistor secara instan. Tidak perlu lagi membawa tabel referensi fisik atau melakukan perhitungan manual yang memakan waktu. Cukup dengan beberapa klik, pengguna dapat mengetahui nilai presisi resistor yang mereka butuhkan, kapan pun dan di mana pun melalui perangkat elektronik mereka. Website ini memberikan nilai keakuratan yang tinggi. Hal ini sangat krusial dalam merancang sirkuit elektronik yang membutuhkan presisi tinggi, di mana kesalahan kecil sekalipun dapat berdampak signifikan pada kinerja rangkaian. User interface yang sederhana memudahkan siapa pun untuk menggunakannya, sambil menghemat waktu dan tenaga dalam proses pengecekan dan perhitungan resistor.  </p>
             </div>
             <div class="gambar-manfaat">
               <img src="/resource/svg/manfaat.svg" alt="">
@@ -354,12 +358,12 @@
     </main>
     <!--FOOTER-->
     <footer class="footer">
-      <div class="footer-logo">Resiscolor.com</div>
+      <div class="footer-logo">Resiscolor</div>
       <div class="social-links">
         <ul class="social-list">
           <li>
             <a
-              href="mailto:teamresiscolor@example.com?subject=Hello&body=How are you?"
+              href="mailto:timresiscolor@gmail.com"
               target="_blank"
               class="social-link"
             >
@@ -385,9 +389,7 @@
 
       <div class="footer-bottom">
         Made by Official Team Resiscolor
-        <a href="https://colorlib.com" target="_blank" rel="noopener"
-          >Resiscolor.com</a
-        >
+        <a href="https://resiscolor.vercel.app">Resiscolor</a>
       </div>
       <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/js/all.min.js"></script>
     </footer>
